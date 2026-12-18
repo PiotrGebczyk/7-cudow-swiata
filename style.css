@@ -1,0 +1,566 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #222;
+  line-height: 1.5;
+}
+
+a {
+  color: #003399;
+  font-weight: bold;
+}
+
+a:hover {
+  color: darkred;
+}
+
+#naglowek {
+  background-color: navy;
+  color: white;
+  padding: 18px;
+  text-align: center;
+  border-bottom: 5px solid gold;
+}
+
+#logo {
+  display: inline-block;
+  padding: 10px 25px;
+  border: 3px solid gold;
+  background-color: #001f4d;
+  color: gold;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  animation: animacja_logo 4s infinite alternate;
+}
+
+@keyframes animacja_logo {
+  0% {
+    background-color: #001f4d;
+    color: gold;
+    border-color: gold;
+    border-radius: 0px;
+    box-shadow: 0 0 5px gold;
+  }
+  50% {
+    background-color: #004080;
+    color: white;
+    border-color: orange;
+    border-radius: 20px;
+    box-shadow: 0 0 20px yellow;
+  }
+  100% {
+    background-color: #191970;
+    color: yellow;
+    border-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 12px orange;
+  }
+}
+
+.podtytul {
+  margin: 8px 0 0 0;
+  font-size: 15px;
+  color: #dddddd;
+}
+
+#menu {
+  background-color: #336699;
+  padding: 10px;
+  text-align: center;
+  border-bottom: 3px solid #003366;
+}
+
+#menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#menu li {
+  display: inline-block;
+  margin: 3px;
+}
+
+#menu a {
+  display: inline-block;
+  padding: 8px 14px;
+  background-color: navy;
+  color: white;
+  text-decoration: none;
+  border: 2px solid white;
+  border-radius: 15px;
+  font-size: 14px;
+}
+
+#menu a:hover {
+  background-color: gold;
+  color: black;
+  border-color: black;
+}
+
+#menu a.aktywny {
+  background-color: orange;
+  color: black;
+  border-color: black;
+}
+
+#kontener {
+  width: 100%;
+  overflow: hidden;
+  padding: 15px;
+}
+
+#lewy {
+  float: left;
+  width: 20%;
+  padding: 12px;
+  background-color: #e6f0ff;
+  border: 2px solid #336699;
+}
+
+#tresc {
+  float: left;
+  width: 60%;
+  padding: 15px 22px;
+  background-color: white;
+  border: 2px solid #cccccc;
+}
+
+#prawy {
+  float: left;
+  width: 20%;
+  padding: 12px;
+  background-color: #fff8dc;
+  border: 2px solid #cc9900;
+}
+
+.ramka {
+  margin-bottom: 22px;
+  padding-bottom: 12px;
+  border-bottom: 1px dashed #bbbbbb;
+}
+
+h1, h2 {
+  color: navy;
+  margin-top: 0;
+}
+
+h3 {
+  color: #004080;
+}
+
+.linki_zewn {
+  background-color: #eef5ff;
+  border-left: 4px solid navy;
+  padding: 8px 12px;
+}
+
+.galeria_okno {
+  width: 600px;
+  max-width: 100%;
+  height: 400px;
+  margin: 15px auto;
+  overflow: hidden;
+  border: 4px solid navy;
+  background-color: black;
+}
+
+.galeria_pasek {
+  width: 700%;
+  height: 100%;
+  animation: pokaz_slajdow 21s infinite;
+}
+
+.galeria_okno:hover .galeria_pasek {
+  animation-play-state: paused;
+}
+
+.slajd {
+  width: 14.2857%;
+  height: 100%;
+  float: left;
+  margin: 0;
+  position: relative;
+}
+
+.slajd img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.slajd figcaption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(0, 0, 50, 0.75);
+  color: white;
+  padding: 8px 12px;
+  font-weight: bold;
+  text-align: center;
+}
+
+@keyframes pokaz_slajdow {
+  0%, 10% { margin-left: 0%; }
+  14%, 24% { margin-left: -100%; }
+  28%, 38% { margin-left: -200%; }
+  42%, 52% { margin-left: -300%; }
+  56%, 66% { margin-left: -400%; }
+  70%, 80% { margin-left: -500%; }
+  84%, 94% { margin-left: -600%; }
+  100% { margin-left: 0%; }
+}
+
+.miniatury {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.miniatura {
+  display: inline-block;
+  width: 165px;
+  margin: 5px;
+  padding: 4px;
+  border: 1px solid #999;
+  background-color: #fafafa;
+  text-align: center;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.miniatura img {
+  width: 155px;
+  height: 105px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 4px auto;
+}
+
+.zdjecie_opis {
+  margin: 12px 0;
+  text-align: center;
+}
+
+.zdjecie_opis img {
+  width: 560px;
+  max-width: 100%;
+  height: 370px;
+  object-fit: cover;
+  border: 3px solid navy;
+}
+
+.zdjecie_opis figcaption {
+  font-style: italic;
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
+
+.tabela_scroll {
+  overflow-x: auto;
+}
+
+table.tabela_cudow {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+  background-color: white;
+}
+
+table.tabela_cudow caption {
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+table.tabela_cudow th,
+table.tabela_cudow td {
+  border: 1px solid #666;
+  padding: 8px;
+  text-align: left;
+}
+
+table.tabela_cudow thead th {
+  background-color: navy;
+  color: white;
+}
+
+table.tabela_cudow tbody tr:nth-child(even) {
+  background-color: #f4f7fb;
+}
+
+.film_box video {
+  width: 100%;
+  max-width: 560px;
+  border: 2px solid #333;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.muzyka_box audio {
+  width: 100%;
+  max-width: 400px;
+}
+
+.mapa_google iframe {
+  width: 100%;
+  height: 320px;
+  border: 2px solid navy;
+}
+
+.ankieta label {
+  font-weight: bold;
+}
+
+.ankieta input[type="text"],
+.ankieta input[type="number"],
+.ankieta select,
+.ankieta textarea {
+  width: 100%;
+  max-width: 420px;
+  padding: 6px;
+  margin-top: 4px;
+  margin-bottom: 10px;
+  border: 1px solid #888;
+  font-family: Arial, sans-serif;
+}
+
+.ankieta fieldset {
+  border: 1px solid #999;
+  padding: 10px;
+  margin-bottom: 12px;
+  background-color: #fafafa;
+}
+
+.ankieta fieldset label {
+  font-weight: normal;
+  display: inline-block;
+  margin-right: 14px;
+  margin-bottom: 5px;
+}
+
+.przycisk_wyslij {
+  background-color: navy;
+  color: white;
+  border: 2px solid black;
+  padding: 8px 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.przycisk_wyczysc {
+  background-color: #ddd;
+  color: black;
+  border: 2px solid #666;
+  padding: 8px 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.gora_link {
+  text-align: right;
+  margin-top: 10px;
+}
+
+.nawigacja_dol {
+  margin-top: 14px;
+  text-align: center;
+}
+
+.nawigacja_dol a {
+  display: inline-block;
+  padding: 6px 12px;
+  margin: 4px;
+  background-color: #e6f0ff;
+  border: 1px solid navy;
+  text-decoration: none;
+}
+
+#stopka {
+  clear: both;
+  background-color: navy;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  border-top: 4px solid gold;
+  font-size: 14px;
+}
+
+#stopka a {
+  color: yellow;
+}
+
+@media screen and (min-width: 601px) and (max-width: 1199px) {
+  body {
+    background-color: #e8f5e9;
+  }
+
+  #naglowek {
+    background-color: darkgreen;
+    border-bottom-color: lightgreen;
+  }
+
+  #logo {
+    background-color: #0b3d0b;
+    color: lightgreen;
+    border-color: lightgreen;
+    font-size: 24px;
+  }
+
+  #menu {
+    background-color: #c8e6c9;
+    border-bottom-color: green;
+  }
+
+  #menu li {
+    display: inline-block;
+    width: 23%;
+    margin: 4px 0.5%;
+  }
+
+  #menu a {
+    display: block;
+    width: 100%;
+    border-radius: 0px;
+    background-color: white;
+    color: darkgreen;
+    border: 2px solid green;
+  }
+
+  #menu a:hover,
+  #menu a.aktywny {
+    background-color: darkgreen;
+    color: white;
+  }
+
+  #prawy {
+    display: none;
+  }
+
+  #tresc {
+    width: 72%;
+    border-color: green;
+  }
+
+  #lewy {
+    width: 28%;
+    background-color: #dcedc8;
+    border-color: green;
+  }
+
+  .galeria_okno {
+    height: 320px;
+    border-color: darkgreen;
+  }
+
+  h1, h2, h3 {
+    color: darkgreen;
+  }
+
+  table.tabela_cudow thead th {
+    background-color: darkgreen;
+  }
+
+  #stopka {
+    background-color: darkgreen;
+    border-top-color: lightgreen;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  body {
+    background-color: #fff3e0;
+  }
+
+  #naglowek {
+    background-color: darkred;
+    border-bottom-color: orange;
+    padding: 12px;
+  }
+
+  #logo {
+    font-size: 19px;
+    padding: 8px 12px;
+    background-color: #550000;
+    color: orange;
+    border-color: orange;
+  }
+
+  #menu {
+    background-color: #440000;
+    border-bottom-color: orange;
+    padding: 8px;
+  }
+
+  #menu li {
+    display: block;
+    width: 100%;
+    margin: 4px 0;
+  }
+
+  #menu a {
+    display: block;
+    width: 100%;
+    text-align: left;
+    border-radius: 0px;
+    background-color: #771111;
+    color: white;
+    border: 0;
+    border-left: 6px solid orange;
+  }
+
+  #menu a:hover,
+  #menu a.aktywny {
+    background-color: orange;
+    color: black;
+  }
+
+  #lewy,
+  #prawy {
+    display: none;
+  }
+
+  #kontener {
+    padding: 8px;
+  }
+
+  #tresc {
+    width: 100%;
+    float: none;
+    padding: 12px;
+    border-color: darkred;
+  }
+
+  .galeria_okno {
+    height: 220px;
+    border-color: darkred;
+  }
+
+  .zdjecie_opis img {
+    height: 220px;
+    border-color: darkred;
+  }
+
+  h1, h2, h3 {
+    color: darkred;
+  }
+
+  table.tabela_cudow thead th {
+    background-color: darkred;
+  }
+
+  #stopka {
+    background-color: darkred;
+    border-top-color: orange;
+  }
+}
