@@ -21,6 +21,10 @@ a:hover {
 }
 
 #naglowek {
+  display: block;
+  width: 100%;
+  float: none;
+  position: static;
   background-color: navy;
   color: white;
   padding: 18px;
@@ -43,25 +47,19 @@ a:hover {
 
 @keyframes animacja_logo {
   0% {
-    background-color: #001f4d;
-    color: gold;
-    border-color: gold;
     border-radius: 0px;
     box-shadow: 0 0 5px gold;
+    transform: scale(1);
   }
   50% {
-    background-color: #004080;
-    color: white;
-    border-color: orange;
     border-radius: 20px;
-    box-shadow: 0 0 20px yellow;
+    box-shadow: 0 0 22px yellow;
+    transform: scale(1.04);
   }
   100% {
-    background-color: #191970;
-    color: yellow;
-    border-color: white;
     border-radius: 8px;
     box-shadow: 0 0 12px orange;
+    transform: scale(1.01);
   }
 }
 
@@ -71,25 +69,34 @@ a:hover {
   color: #dddddd;
 }
 
-#menu {
+#pasek_menu {
+  display: block;
+  width: 100%;
+  float: none;
+  clear: both;
+  position: static;
   background-color: #336699;
   padding: 10px;
   text-align: center;
   border-bottom: 3px solid #003366;
 }
 
-#menu ul {
+#pasek_menu ul {
+  display: block;
+  width: 100%;
+  position: static;
+  float: none;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
-#menu li {
+#pasek_menu li {
   display: inline-block;
   margin: 3px;
 }
 
-#menu a {
+#pasek_menu a {
   display: inline-block;
   padding: 8px 14px;
   background-color: navy;
@@ -100,20 +107,24 @@ a:hover {
   font-size: 14px;
 }
 
-#menu a:hover {
+#pasek_menu a:hover {
   background-color: gold;
   color: black;
   border-color: black;
 }
 
-#menu a.aktywny {
+#pasek_menu a.aktywny {
   background-color: orange;
   color: black;
   border-color: black;
 }
 
 #kontener {
+  display: block;
   width: 100%;
+  float: none;
+  clear: both;
+  position: static;
   overflow: hidden;
   padding: 15px;
 }
@@ -417,18 +428,28 @@ table.tabela_cudow tbody tr:nth-child(even) {
     font-size: 24px;
   }
 
-  #menu {
+  #pasek_menu {
+    display: block;
+    width: 100%;
+    float: none;
+    clear: both;
+    position: static;
     background-color: #c8e6c9;
     border-bottom-color: green;
   }
 
-  #menu li {
+  #pasek_menu ul {
+    display: block;
+    width: 100%;
+  }
+
+  #pasek_menu li {
     display: inline-block;
     width: 23%;
     margin: 4px 0.5%;
   }
 
-  #menu a {
+  #pasek_menu a {
     display: block;
     width: 100%;
     border-radius: 0px;
@@ -437,8 +458,8 @@ table.tabela_cudow tbody tr:nth-child(even) {
     border: 2px solid green;
   }
 
-  #menu a:hover,
-  #menu a.aktywny {
+  #pasek_menu a:hover,
+  #pasek_menu a.aktywny {
     background-color: darkgreen;
     color: white;
   }
@@ -496,19 +517,29 @@ table.tabela_cudow tbody tr:nth-child(even) {
     border-color: orange;
   }
 
-  #menu {
+  #pasek_menu {
+    display: block;
+    width: 100%;
+    float: none;
+    clear: both;
+    position: static;
     background-color: #440000;
     border-bottom-color: orange;
     padding: 8px;
   }
 
-  #menu li {
+  #pasek_menu ul {
+    display: block;
+    width: 100%;
+  }
+
+  #pasek_menu li {
     display: block;
     width: 100%;
     margin: 4px 0;
   }
 
-  #menu a {
+  #pasek_menu a {
     display: block;
     width: 100%;
     text-align: left;
@@ -519,8 +550,8 @@ table.tabela_cudow tbody tr:nth-child(even) {
     border-left: 6px solid orange;
   }
 
-  #menu a:hover,
-  #menu a.aktywny {
+  #pasek_menu a:hover,
+  #pasek_menu a.aktywny {
     background-color: orange;
     color: black;
   }
